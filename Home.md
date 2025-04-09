@@ -12,8 +12,8 @@ PILDID:
 
 ![Inkremintaalne](https://annaabi.ee/mpic/170810/Backup-6_1.jpg)
 
-Plussid ja miinused
-Iteratiivne lähenemine
+# Plussid ja miinused
+### Iteratiivne lähenemine
 
 Plussid:
 
@@ -29,7 +29,7 @@ Kõrge arendusaeg ja kulud, kuna protsess on pidev ja tsükliline.
 
 Täieliku toote valmimine võib võtta kauem aega.
 
-Inkrementaalne lähenemine
+### Inkrementaalne lähenemine
 
 Plussid:
 
@@ -45,7 +45,7 @@ Miinused:
 
 Kõik osad peavad olema hästi integreeritud, et toode oleks lõppkokkuvõttes ühtne ja funktsionaalne.
 
-Erinevused nende vahel
+# Erinevused nende vahel
 Fookus:
 
 Iteratiivne lähenemine keskendub protsessi pidevale parendamisele ja täiendamisele vastavalt tagasisidele.
