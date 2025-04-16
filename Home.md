@@ -1,68 +1,71 @@
-Iteratiivne ja inkrementaalne lähenemine
-# Mis see on?
-Iteratiivne ja inkrementaalne lähenemine on projektijuhtimise ja tarkvara arendamise meetodid, mis aitavad arendada tooteid ja teenuseid samm-sammult. Need mõisted on tihedalt seotud, kuid neil on erinev fookus.
+Iterative and Incremental Approach
+# What is it?
+Iterative Approach: Involves repeating the development process through iterations, where each iteration is based on feedback and improvements from the previous one, gradually advancing the product.
 
-Iteratiivne lähenemine tähendab, et arendusprotsess kordub (iteratsioonide kaudu), kus iga järgmine iteratsioon põhineb eelneva tagasisidel ja tulemuste täiustamisel. Iga iteratsioon viib toote arendamise järgmisele tasemele.
+Incremental Approach: Focuses on developing the product in small, cumulative parts (increments), each adding new features that can function independently.
 
-Inkrementaalne lähenemine keskendub sellele, et toode arendatakse väikestes, järk-järgult lisanduvates osades (inkrementides). Iga inkrement toob uusi funktsioone ja omadusi, mis võivad töötada iseseisvalt.
+The iterative approach means that the development process repeats (through iterations), with each iteration based on feedback from the previous one and improvements made to the results. Each iteration advances the product to the next level.
 
-PILDID:
+The incremental approach focuses on developing the product in small, gradually added parts (increments). Each increment brings new features and capabilities that can work independently.
+
+IMAGES:
+
 
 ![iteratiivne](https://lh6.googleusercontent.com/tKHgp1jzF011EbWfODbsapt9-RinhR-BUMCJyhmhNW63UnX3V0FFhW2g6h7YnndgJgXPnKNEkuvft_Szd_SpiduTYvzKO32dvWGZphYkQUvsvDG3ivzdJBg2aGxf0XsuVCydDohGBvVolsWxBw)
 
 ![Inkremintaalne](https://annaabi.ee/mpic/170810/Backup-6_1.jpg)
 
-# Plussid ja miinused
-### Iteratiivne lähenemine
+# Pros and Cons
+## Iterative Approach
+Pros:
 
-Plussid:
+Allows continuous feedback collection and product improvement.
 
-Võimaldab pidevat tagasiside kogumist ja toote täiustamist.
+Flexible, as it can quickly respond to changes and corrections.
 
-Paindlik, kuna saab kiiresti reageerida muudatustele ja parandustele.
+Risk is reduced, as development is tested and adjusted at each stage.
 
-Väheneb risk, kuna arendust testitakse ja kohandatakse igas etapis.
+Cons:
 
-Miinused:
+High development time and costs, as the process is continuous and cyclical.
 
-Kõrge arendusaeg ja kulud, kuna protsess on pidev ja tsükliline.
+The complete product may take longer to finish.
 
-Täieliku toote valmimine võib võtta kauem aega.
+## Incremental Approach
+Pros:
 
-### Inkrementaalne lähenemine
+Fast development, as each increment delivers a working part of the product’s functionality.
 
-Plussid:
+Quick feedback and product usage starting from the early stages.
 
-Kiire arendus, kuna iga inkrement annab välja töötava osa toote funktsionaalsusest.
+Reduces the risk of project failure, as each part is independently upgradable.
 
-Kiire tagasiside ja toote kasutamine alates esimestest etappidest.
+Cons:
 
-Väheneb projekti ebaõnnestumise risk, kuna iga osa on omaette täiendatav.
+Individual increments may be small and not fully functional before the final product is complete.
 
-Miinused:
+All parts must be well-integrated for the product to be cohesive and functional.
 
-Üksikud inkreendid võivad olla väikesed ja mitte täielikult toimivad enne lõpptooteni jõudmist.
+# Differences Between Them
+Focus:
 
-Kõik osad peavad olema hästi integreeritud, et toode oleks lõppkokkuvõttes ühtne ja funktsionaalne.
+The iterative approach focuses on the continuous improvement and enhancement of the process based on feedback.
 
-# Erinevused nende vahel
-Fookus:
+The incremental approach focuses on developing the product in small, additional parts that gradually build up.
 
-Iteratiivne lähenemine keskendub protsessi pidevale parendamisele ja täiendamisele vastavalt tagasisidele.
+Results:
 
-Inkrementaalne lähenemine keskendub toote arendamisele väikeste, täiendavate osade kaudu, mis lisanduvad järk-järgult.
+In the iterative approach, each iteration results in a partially completed product with continuously updated functionality.
 
-Tulemused:
+In the incremental approach, each increment brings out new functionality that can work independently.
 
-Iteratiivses lähenemises on iga iteratsioon osaliselt valmis toode, millel on pidevalt täiendatud funktsionaalsus.
+# Where is it used?
+Software Development: Both iterative and incremental approaches are widely used in software development because they offer flexibility and quick adaptation to changing conditions. Agile, Scrum, and Kanban are the most popular frameworks that employ these approaches.
 
-Inkrementaalses lähenemises iga inkrement toob välja uue funktsionaalsuse, mis võib töötada iseseisvalt.
+Project Management: For large and complex projects, where the initial vision might change or evolve, these approaches are useful to ensure project success at each stage.
 
-Kus seda kasutatakse?
-Tarkvaraarendus: Iteratiivset ja inkrementaalset lähenemist kasutatakse laialdaselt tarkvara arenduses, kuna see võimaldab paindlikkust ja kiiret kohandamist muutuvates tingimustes. Agile, Scrum ja Kanban on populaarseimad raamistikud, mis kasutavad neid lähenemisviise.
+Product Development: These approaches are also used in product development to create prototypes, test the market, and improve the product based on feedback.
 
-Projektijuhtimine: Suurte ja keeruliste projektide puhul, kus esialgne visioon võib muutuda või areneda, on need lähenemisviisid kasulikud, et tagada projekti edu igal etapil.
 
-Tootearendus: Kasutatakse ka toote arendamisel, et luua prototüüpe, testida turul ja täiustada toodet vastavalt tagasisidele.
 
 
