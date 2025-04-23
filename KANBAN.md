@@ -14,6 +14,11 @@ Kanban is widely used in many industries, including:
 * Project management
 * Personal productivity tools
 
+### Sources
+[Atlassian](https://www.atlassian.com/agile/kanban)
+[LeanKit](https://leankit.com/learn/kanban/what-is-kanban/)
+[Wiki](https://en.wikipedia.org/wiki/Kanban_(development))
+
 It’s most effective when work needs to flow through several stages, such as “To Do,” “In Progress,” and “Done.”
 
 # Core Principles of Kanban :
