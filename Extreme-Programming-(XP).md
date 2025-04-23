@@ -15,3 +15,16 @@ XP encourages frequent releases in short development cycles, paired programming,
 * Agile software development environments
 
 * Teams focused on high-quality, maintainable code
+
+## Core Values of XP
+XP is built around five key values:
+
+1. Communication – Continuous collaboration among team members.
+
+1. Simplicity – Build only what is needed right now.
+
+1. Feedback – Regular feedback from the customer and automated tests.
+
+1. Courage – Make bold changes when necessary.
+
+1. Respect – Mutual respect among all team members.
