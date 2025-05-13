@@ -32,3 +32,17 @@ Not ideal for small teams or projects without clear features
 Requires upfront modeling and planning
 
 Heavy reliance on experienced developers
+
+## Practical part:
+
+How My Work Relates to FDD
+I implemented two features:
+
+ * Search music
+
+ * Add to favorites
+
+These are clear, self-contained features that provide value to the user and match the idea of FDD.
+
+LINK:
+[CodeSandBox ](https://codesandbox.io/p/devbox/vy7hr4)
