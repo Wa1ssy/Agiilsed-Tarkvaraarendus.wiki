@@ -46,3 +46,12 @@ These are clear, self-contained features that provide value to the user and matc
 
 LINK:
 [CodeSandBox ](https://codesandbox.io/p/devbox/vy7hr4)
+
+Miro Task:
+
+How My Work Relates to Feature-Driven Development (FDD)
+In this project, I followed the principles of Feature-Driven Development (FDD) by identifying and implementing small, valuable features of a Spotify-like application. My work included both planning on a Miro board and coding in Python.
+
+Miro link : [LINK](https://miro.com/app/board/uXjVI2ErEWc=/?share_link_id=451261630051)
+
+
