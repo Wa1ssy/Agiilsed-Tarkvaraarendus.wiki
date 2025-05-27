@@ -64,16 +64,16 @@ Praktikantidele antakse lihtsamad ülesanded, mille abil nad õpivad samm-sammul
 
 Projekti kestus on neli kuud, mille jooksul planeeritakse 8 iteratsiooni – igaüks kestab 2 nädalat. Crystal-soovitusel tehakse sagedasi ja väikseid tarnimisi, seetõttu toimub iga iteratsiooni lõpus demo kliendile ja tagasiside kogumine.
 
-🟢 Iteratsiooniplaan:
-Iteratsioon 1–2: Nõuete täpsustamine, disain, arhitektuur, prototüübi loomine (login, tundide lisamine).
+Iteratsiooniplaan:
+* Iteratsioon 1–2: Nõuete täpsustamine, disain, arhitektuur, prototüübi loomine (login, tundide lisamine).
 
-Iteratsioon 3–4: Õppematerjalide jagamine, kasutajate rollid, andmete salvestamine (pilves/local).
+* Iteratsioon 3–4: Õppematerjalide jagamine, kasutajate rollid, andmete salvestamine (pilves/local).
 
-Iteratsioon 5–6: Õpilaste jälgimise funktsioonid, edusammude vaade, õpetajate tagasiside.
+* Iteratsioon 5–6: Õpilaste jälgimise funktsioonid, edusammude vaade, õpetajate tagasiside.
 
-Iteratsioon 7: Testimine, vigade parandamine, täiendused vastavalt kasutajate ja kliendi soovidele.
+* Iteratsioon 7: Testimine, vigade parandamine, täiendused vastavalt kasutajate ja kliendi soovidele.
 
-Iteratsioon 8: Lõplik MVP, dokumentatsioon, esitluseks ettevalmistus.
+* Iteratsioon 8: Lõplik MVP, dokumentatsioon, esitluseks ettevalmistus.
 
 Iga iteratsiooni alguses tehakse planeerimiskoosolek ja lõpus retrospektiiv. Praktikantide kaasamisel rõhutatakse õppimist jooksvalt. Projektijuht jälgib edenemist ja toetab vajadusel muutustega kohandumist.
 
