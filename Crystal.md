@@ -1,5 +1,3 @@
-# Create the content for the GitHub wiki page in markdown format
-md_content = """
 # eEduka Projekt – Crystal Meetodi Rakendamine
 
 ## Projektinimi: *eEduka*
@@ -99,13 +97,3 @@ Tagasiside kogutakse iganädalastel kliendikohtumistel ja iga iteratsiooni lõpu
 ---
 
 ## 8. Crystal-meetodi skeem
-
-![Crystal Skeem](A_diagram_visually_representing_the_Crystal_Agile_.png)
-"""
-
-# Save the content to a Markdown (.md) file
-file_path = "/mnt/data/eEduka_Crystal_Projekt.md"
-with open(file_path, "w", encoding="utf-8") as f:
-    f.write(md_content)
-
-file_path
