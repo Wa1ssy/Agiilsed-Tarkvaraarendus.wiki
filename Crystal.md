@@ -97,3 +97,6 @@ Tagasiside kogutakse iganädalastel kliendikohtumistel ja iga iteratsiooni lõpu
 ---
 
 ## 8. Crystal-meetodi skeem
+
+![ChatGPT Image 27  mai 2025, 13_23_19](https://github.com/user-attachments/assets/d7b1643e-7145-4a35-8050-9914c815c029)
+
