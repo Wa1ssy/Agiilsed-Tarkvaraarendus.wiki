@@ -95,7 +95,9 @@
 </li>
 </ul>
 <hr data-start="3446" data-end="3449">
-<h2 data-start="3451" data-end="3477">4. Riskid ja maandamine</h2>
+<h2 data-start="3451" data-end="3477"><html>
+<body>
+<!--StartFragment--><h2 data-start="3451" data-end="3477">4. Riskid ja maandamine</h2>
 <div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
 Risk | Kirjeldus | Lahendus
 -- | -- | --
@@ -103,6 +105,9 @@ Kommunikatsioonikatkestus | Slackis ja Zoomis suhtlus võib jääda ebajärjepid
 Ebamäärased rollid | Osad liikmed ei tea täpselt, mille eest vastutavad | Rollid määratletakse esimeses iteratsioonis ja dokumenteeritakse GitHub Wikisse
 Praktikantide madal produktiivsus | Vähene kogemus võib aeglustada tööd | Mentorprogramm, järk-järguline ülesannete keerukus, pidev tagasiside
 
+</div></div><!--EndFragment-->
+</body>
+</html>
 </div></div><!--EndFragment-->
 </body>
 </html>
