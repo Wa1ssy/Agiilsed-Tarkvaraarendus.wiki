@@ -42,17 +42,7 @@ V-Modelist:
 
 ## Õppematerjalide leidmine ja analüüs
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Metoodika | Allika pealkiri ja link | Miks valisid? | Tugevused | Mida õppija saab?
--- | -- | -- | -- | --
-RAD | RAD Model - YouTube | Lühike ja visuaalne selgitus | Animatsioonid, selged näited | Mõistab RAD-tsükli loogikat ja rakendust
-V-Model | V-Model Explained - Guru99 | Selge ja samm-sammuline artikkel | Tabelid, võrdlused, struktureeritud | Saab teada V-Modeli iga etapi rolli ja testi sobivuse
-
-</body></html><!--EndFragment-->
-</body>
-</html>| Metoodika   | Allika pealkiri ja link                                                            | Miks valisid?                    | Tugevused                           | Mida õppija saab?                                     |
+| Metoodika   | Allika pealkiri ja link                                                            | Miks valisid?                    | Tugevused                           | Mida õppija saab?                                     |
 | ----------- | ---------------------------------------------------------------------------------- | -------------------------------- | ----------------------------------- | ----------------------------------------------------- |
-| **RAD**     | [[RAD Model - YouTube](https://www.youtube.com/watch?v=FjC3oNw9YdM)](https://www.youtube.com/watch?v=FjC3oNw9YdM)                 | Lühike ja visuaalne selgitus     | Animatsioonid, selged näited        | Mõistab RAD-tsükli loogikat ja rakendust              |
-| **V-Model** | [[V-Model Explained - Guru99](https://www.guru99.com/v-model-software-testing.html)](https://www.guru99.com/v-model-software-testing.html) | Selge ja samm-sammuline artikkel | Tabelid, võrdlused, struktureeritud | Saab teada V-Modeli iga etapi rolli ja testi sobivuse |
+| **RAD**     | [RAD Model - YouTube](https://www.youtube.com/watch?v=FjC3oNw9YdM)                 | Lühike ja visuaalne selgitus     | Animatsioonid, selged näited        | Mõistab RAD-tsükli loogikat ja rakendust              |
+| **V-Model** | [V-Model Explained - Guru99](https://www.guru99.com/v-model-software-testing.html) | Selge ja samm-sammuline artikkel | Tabelid, võrdlused, struktureeritud | Saab teada V-Modeli iga etapi rolli ja testi sobivuse |
