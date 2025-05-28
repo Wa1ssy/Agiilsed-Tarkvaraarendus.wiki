@@ -6,7 +6,7 @@
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>
+<!--StartFragment-->
 Kriteerium | RAD | V-Model
 -- | -- | --
 Lähtekoht | Kasutajate vajadused | Täpsed nõuded ja planeerimine
@@ -16,6 +16,6 @@ Sobivus kiirele MVP-le | Väga sobiv | Ei sobi kiireks prototüüpimiseks
 Riskitase | Madal – kiire tagasiside | Kõrgem – hiline probleemide avastamine
 Klientide kaasamine | Aktiivne igas etapis | Vähem kaasamist kuni testimiseni
 
-</body></html><!--EndFragment-->
+<!--EndFragment-->
 </body>
 </html>
